@@ -4,7 +4,7 @@
     "supported_formats": [16,999],
     "min_format": [16],
     "max_format": [999],
-    "description": "punchy汉化包"
+    "description": "Punchy汉化包"
   },
     "overlays": { 
        "entries": [
