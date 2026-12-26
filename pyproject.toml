@@ -1,0 +1,7 @@
+[project]
+name = "translation-for-punchy"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "mods-string-extractor>=1.0.2",
+]

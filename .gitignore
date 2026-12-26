@@ -1,0 +1,78 @@
+# ==========================================
+# 1. Java / Minecraft Mod / Gradle (核心：排除 jar)
+# ==========================================
+*.jar
+*.war
+*.ear
+*.nar
+
+!gradle/wrapper/gradle-wrapper.jar
+# !libs/*.jar
+
+# Gradle 构建目录与缓存
+.gradle/
+build/
+out/
+classes/
+!src/**/build/
+
+# IntelliJ IDEA / Eclipse / VSCode
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# Minecraft 运行目录
+run/
+logs/
+crash-reports/
+debug/
+config/
+mods/
+resourcepacks/
+shaderpacks/
+saves/
+screenshots/
+world/
+
+# ==========================================
+# 2. Rust / iOS XCFramework 
+# ==========================================
+target/
+**/*.rs.bk
+Cargo.lock
+*.xcframework
+*.framework
+*.a
+*.dylib
+*.so
+*.dSYM/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+build-xcframework/
+
+# ==========================================
+# 3. macOS / 通用系统与编辑器文件
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+*.swp
+*.swo
+*~
+*.log
+*.tmp
+.env
+.env.local
+/.venv/
+/extracted/

@@ -1,0 +1,23 @@
+version = 1
+revision = 5
+requires-python = ">=3.13"
+
+[[package]]
+name = "mods-string-extractor"
+version = "1.0.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/93/f2/bab4f35f407eef78c9a7121b3eefbfdf008a8012e98cf5469e5059c25c82/mods_string_extractor-1.0.2.tar.gz", hash = "sha256:8f4408e5c80c36de22dd26c4c4a790771bfca4ad330554273bb803d93a2b58ee", size = 19453, upload-time = "2026-02-28T02:16:07.509Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fb/df/e5d9ae1ef8bd997a5991d5ed297673dffcd3e4cd1791de9c66bc2f2bf8b6/mods_string_extractor-1.0.2-py3-none-any.whl", hash = "sha256:35dbe1bcb4558cb5f5fd3d72310922c5c850360b662f505b605dd4bcdd698d7f", size = 10533, upload-time = "2026-02-28T02:16:06.492Z" },
+]
+
+[[package]]
+name = "translation-for-punchy"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "mods-string-extractor" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "mods-string-extractor", specifier = ">=1.0.2" }]
