@@ -29,22 +29,18 @@ jobs:
           ref: ${{ github.ref }}
 
       - name: Package resource pack
-        id: package
         run: |
           cd "TranslationsForPunchy"
           zip -r "../TranslationsForPunchy-${RELEASE_TAG}.zip" . -x '*.DS_Store'
           cd ..
           FILE="TranslationsForPunchy-${RELEASE_TAG}.zip"
           sha256sum "$FILE" > "$FILE.sha256"
-          echo "sha256=$(cut -d' ' -f1 "$FILE.sha256")" >> "$GITHUB_OUTPUT"
 
       - name: Publish GitHub release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.RELEASE_TAG }}
-          generate_release_notes: true
-          body: |
-            SHA-256 (`TranslationsForPunchy-${{ env.RELEASE_TAG }}.zip`): `${{ steps.package.outputs.sha256 }}`
+          # 不设置 body / generate_release_notes，保留手写 Release 标题与正文
           files: |
             TranslationsForPunchy-${{ env.RELEASE_TAG }}.zip
             TranslationsForPunchy-${{ env.RELEASE_TAG }}.zip.sha256
