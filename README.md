@@ -22,13 +22,13 @@ Punchy 及其附属模组的中文翻译资源包。
    - Windows：`extractJSON.bat`
    - macOS：`extractJSON.command`
    - Linux：运行 `./extractJSON.sh`。如果系统未将脚本标记为可执行，可运行 `bash extractJSON.sh`。
-4. 提取结果会写入 `extracted/`，按模组 ID 分类。提取出的语言文件可作为翻译参考；中文资源包文件位于 `Punchy汉化/assets/<模组ID>/lang/zh_cn.json`。
+4. 提取结果会写入 `extracted/`，按模组 ID 分类。提取出的语言文件可作为翻译参考；中文资源包文件位于 `TranslationsForPunchy/assets/<模组ID>/lang/zh_cn.json`。
 
 脚本从自身所在目录定位 `mods/` 和 `extracted/`，因此不必先切换到仓库目录。`mods/` 和 `extracted/` 不包含在 Git 版本库中。
 
 ## 资源包
 
-`Punchy汉化/` 是可直接放入 Minecraft 的资源包目录。
+`TranslationsForPunchy/` 是可直接放入 Minecraft 的资源包目录。
 
 推送格式为 `v*` 的标签（例如 `v1.0.0`）会自动打包资源包并创建 GitHub Release。Release 中的 ZIP 可直接作为资源包使用。
 
